@@ -1,0 +1,6 @@
+{
+  "name": "AdminTask",
+  "description": "Narzędzia admina w profilu gracza: losowe przerzucanie po kanałach głosowych oraz losowy pseudonim (cyfry), włączane i wyłączane przełącznikiem.",
+  "authors": [{ "name": "admin", "id": "0" }],
+  "main": "index.js"
+}
