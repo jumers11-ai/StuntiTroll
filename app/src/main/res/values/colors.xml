@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="troll_purple">#6D00C1</color>
+    <color name="troll_purple_dark">#4A0082</color>
+    <color name="troll_accent">#FF4FD8</color>
+    <color name="troll_bg_light">#FAF7FF</color>
+    <color name="troll_bg_dark">#120A1E</color>
+</resources>

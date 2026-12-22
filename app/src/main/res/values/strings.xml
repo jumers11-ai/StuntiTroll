@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">StuntiTroll</string>
+
+    <string name="tab_clips">Klipy</string>
+    <string name="tab_apps">Aplikacje</string>
+    <string name="tab_setup">Ustawienia</string>
+
+    <string name="consent_title">Zanim zaczniesz</string>
+    <string name="consent_body">StuntiTroll potrafi nagrywać ostatnie sekundy dźwięku, który słyszysz z innych aplikacji (np. z rozmowy na Discordzie), żeby zrobić z nich klip.\n\nNagrywaj tylko osoby, które zgadzają się na nagrywanie. Nagrywanie kogoś bez jego zgody może być w niektórych krajach niezgodne z prawem — upewnij się, jakie zasady obowiązują u Ciebie.</string>
+    <string name="consent_accept">Rozumiem, zgadzam się</string>
+    <string name="consent_decline">Nie teraz</string>
+
+    <string name="clip_now">Klip teraz</string>
+    <string name="clip_random">Losowy</string>
+    <string name="clip_stop">Stop</string>
+    <string name="clip_rename">Zmień nazwę</string>
+    <string name="clip_delete">Usuń</string>
+    <string name="clip_import">Dodaj plik .wav</string>
+    <string name="clip_empty">Brak klipów. Dotknij \"Klip teraz\" albo dodaj plik .wav.</string>
+
+    <string name="setup_capture_section">Nagrywanie tego, co słyszysz</string>
+    <string name="setup_capture_permission_missing">Brak pozwolenia na przechwytywanie dźwięku. Dotknij, aby je przyznać.</string>
+    <string name="setup_capture_permission_ok">Przechwytywanie dźwięku jest włączone.</string>
+    <string name="setup_capture_length">Długość bufora: %1$d s</string>
+    <string name="setup_capture_note">Uwaga: niektóre aplikacje (w tym część wersji Discorda) mogą zablokować przechwytywanie swojego dźwięku. Jeśli bufor jest pusty, to ograniczenie tej aplikacji, nie StuntiTroll.</string>
+
+    <string name="setup_overlay_section">Pływający panel</string>
+    <string name="setup_overlay_permission_missing">Brak pozwolenia \"Wyświetlanie nad innymi aplikacjami\". Dotknij, aby je przyznać.</string>
+    <string name="setup_overlay_permission_ok">Pozwolenie przyznane.</string>
+    <string name="setup_overlay_enable">Pokaż pływający panel</string>
+    <string name="setup_overlay_hint">To mobilny odpowiednik globalnych skrótów klawiszowych z wersji na Windows — panel działa nad każdą aplikacją, także nad grą.</string>
+
+    <string name="setup_playback_section">Odtwarzanie klipów</string>
+    <string name="setup_playback_through_speaker">Odtwarzaj przez głośnik</string>
+    <string name="setup_playback_note">Android nie pozwala zwykłym aplikacjom podmienić mikrofon innej aplikacji bez roota, dlatego klipy grają na głos — jeśli masz włączony głośnik podczas rozmowy, Twój mikrofon je \"usłyszy\" tak jak w oryginale z VB-CABLE.</string>
+
+    <string name="setup_vary_section">Wariacja (Vary)</string>
+    <string name="setup_vary_enable">Każde odtworzenie trochę inne</string>
+
+    <string name="notif_channel_name">StuntiTroll – usługa</string>
+    <string name="notif_title">StuntiTroll działa</string>
+    <string name="notif_text">Panel i przechwytywanie dźwięku są aktywne</string>
+    <string name="notif_action_clip">Klip teraz</string>
+    <string name="notif_action_random">Losowy</string>
+    <string name="notif_action_stop">Stop</string>
+</resources>

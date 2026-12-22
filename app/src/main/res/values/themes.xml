@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.StuntiTroll" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/troll_purple_dark</item>
+        <item name="android:windowBackground">@color/troll_bg_light</item>
+    </style>
+</resources>

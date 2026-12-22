@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Clips are user media, not app secrets; excluding them keeps backups small.
+         Users still keep their .wav files on disk either way. -->
+    <exclude domain="file" path="clips/" />
+</full-backup-content>
